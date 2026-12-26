@@ -1,0 +1,74 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-certiai}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-certiai_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-certiai}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-certiai} -d ${POSTGRES_DB:-certiai}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ai-service:
+    build:
+      context: ./ai-service
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-certiai}:${POSTGRES_PASSWORD:-certiai_pass}@postgres:5432/${POSTGRES_DB:-certiai}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      EMBEDDING_MODEL: sentence-transformers/all-MiniLM-L6-v2
+      EMBEDDING_BACKEND: auto
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      PORT: 5000
+      NODE_ENV: production
+      DATABASE_URL: postgresql://${POSTGRES_USER:-certiai}:${POSTGRES_PASSWORD:-certiai_pass}@postgres:5432/${POSTGRES_DB:-certiai}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OCR_SPACE_API_KEY: ${OCR_SPACE_API_KEY:-}
+      AI_SERVICE_URL: http://ai-service:8000
+      REDIS_URL: redis://redis:6379
+      USE_BULLMQ: "true"
+      JWT_SECRET: ${JWT_SECRET:-change-this-in-production}
+      AUTH_REQUIRED: ${AUTH_REQUIRED:-false}
+    ports:
+      - "5000:5000"
+    volumes:
+      - uploads_data:/app/uploads
+      - downloads_data:/app/downloads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ai-service:
+        condition: service_started
+
+volumes:
+  pgdata:
+  uploads_data:
+  downloads_data:

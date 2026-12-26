@@ -48,6 +48,8 @@
             <ul class="nav-links">
                 <li><a href="#home" class="nav-item active" data-target="home">Home</a></li>
                 <li><a href="#extractor" class="nav-item" data-target="extractor">App</a></li>
+                <li><a href="#assistant" class="nav-item" data-target="assistant">AI Assistant</a></li>
+                <li><a href="#review" class="nav-item" data-target="review">Review &amp; Jobs</a></li>
                 <li><a href="#history" class="nav-item" data-target="history">All Records</a></li>
                 <li><a href="#reports" class="nav-item" data-target="reports">Achievements</a></li>
                 <li><a href="#analytics" class="nav-item" data-target="analytics">Learner Analytics</a></li>
@@ -200,6 +202,101 @@
                             </table>
                         </div>
                         <div id="latest-raw-text-container" style="margin-top: 1.5rem;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 2B: AI ASSISTANT (RAG & TOOLS) -->
+            <section id="assistant" class="page-section">
+                <div class="section-container wide">
+                    <div class="section-header flex-header">
+                        <div>
+                            <h2 class="gradient-text">CertiAI RAG Assistant</h2>
+                            <p>Ask natural-language questions over extracted certificates with grounded citations and controlled analytics/export tools.</p>
+                        </div>
+                        <div class="action-buttons">
+                            <button id="run-eval-btn" class="btn-outline" type="button">Run RAG Benchmark</button>
+                        </div>
+                    </div>
+
+                    <div class="card glassmorphism" style="margin-bottom: 1.5rem;">
+                        <div class="assistant-prompts">
+                            <button type="button" class="prompt-chip" data-prompt="Find students who completed certifications related to machine learning and Python">ML &amp; Python students</button>
+                            <button type="button" class="prompt-chip" data-prompt="How many total certificates are there?">Analytics breakdown</button>
+                            <button type="button" class="prompt-chip" data-prompt="Generate an Excel report of all students with AI certificates">Export AI Excel report</button>
+                        </div>
+
+                        <div id="chat-messages" class="chat-messages">
+                            <div class="chat-bubble assistant">
+                                <strong>CertiAI Assistant:</strong> Ask me anything about student certificates, skills, achievements, or request a filtered Excel export. I only cite verified evidence from stored certificates.
+                            </div>
+                        </div>
+
+                        <form id="assistant-form" class="assistant-form">
+                            <input type="text" id="assistant-domain-filter" placeholder="Optional domain filter (e.g. IT &amp; Software)" />
+                            <input type="text" id="assistant-question" placeholder="Ask a question about certificates or students..." required />
+                            <button type="submit" id="assistant-send-btn" class="btn-primary">Ask AI</button>
+                        </form>
+                    </div>
+
+                    <div id="eval-results-panel" class="card glassmorphism hidden">
+                        <h3 style="margin-bottom: 0.75rem;">Evaluation Benchmark Metrics</h3>
+                        <pre id="eval-results-json" class="eval-pre"></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 2C: HUMAN REVIEW & PROCESSING MONITOR -->
+            <section id="review" class="page-section">
+                <div class="section-container wide">
+                    <div class="section-header flex-header">
+                        <div>
+                            <h2 class="gradient-text">Review Queue &amp; Processing Monitor</h2>
+                            <p>Verify low-confidence extractions, edit fields, and monitor background AI jobs.</p>
+                        </div>
+                        <div class="action-buttons">
+                            <span id="storage-mode-badge" class="badge-mini">Storage: checking...</span>
+                            <button id="refresh-monitor-btn" class="btn-outline" type="button">Refresh</button>
+                        </div>
+                    </div>
+
+                    <div class="card glassmorphism" style="margin-bottom: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Certificates Pending Review</h3>
+                        <div id="review-empty-state" class="empty-state">
+                            <p>No certificates are currently flagged for manual review.</p>
+                        </div>
+                        <div id="review-content" class="table-responsive hidden">
+                            <table id="review-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student</th>
+                                        <th>Event / Details</th>
+                                        <th>Organizer</th>
+                                        <th>Confidence</th>
+                                        <th>Missing Fields</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="card glassmorphism">
+                        <h3 style="margin-bottom: 1rem;">Recent Extraction &amp; AI Jobs</h3>
+                        <div class="table-responsive">
+                            <table id="jobs-table">
+                                <thead>
+                                    <tr>
+                                        <th>Job ID</th>
+                                        <th>Type</th>
+                                        <th>Status</th>
+                                        <th>Created</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
                     </div>
                 </div>
             </section>

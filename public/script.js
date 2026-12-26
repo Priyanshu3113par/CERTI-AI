@@ -162,10 +162,23 @@ document.addEventListener('DOMContentLoaded', () => {
                 body: formData
             });
 
-            const result = await response.json();
+            const responseText = await response.text();
+            let result = {};
+            if (responseText) {
+                try {
+                    result = JSON.parse(responseText);
+                } catch {
+                    throw new Error(
+                        `The server returned an invalid response (HTTP ${response.status}). Please check the server logs and try again.`
+                    );
+                }
+            }
 
             if (!response.ok) {
-                throw new Error(result.error || 'Failed to process certificate.');
+                throw new Error(result.error || `Failed to process certificate (HTTP ${response.status}).`);
+            }
+            if (!responseText) {
+                throw new Error('The server returned an empty response. Please check the server logs and try again.');
             }
 
             showStatus('Extraction successful!', 'success');
@@ -238,8 +251,8 @@ document.addEventListener('DOMContentLoaded', () => {
         statusMessage.classList.add('hidden');
     }
 
-    function addResultToTable(result) {
-        const data = result.data;
+    function addResultToTable(result, prepend = true) {
+        const data = result.data || result;
         
         // Hide empty state, show results
         emptyState.classList.add('hidden');
@@ -261,8 +274,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <td><span class="achievement-badge">${escapeHTML(data.Achievement)}</span></td>
         `;
         
-        // Prepend so newest is on top
-        if (resultsTableBody.firstChild) {
+        if (prepend && resultsTableBody.firstChild) {
             resultsTableBody.insertBefore(tr, resultsTableBody.firstChild);
         } else {
             resultsTableBody.appendChild(tr);
@@ -447,13 +459,198 @@ document.addEventListener('DOMContentLoaded', () => {
             const response = await fetch('/api/records');
             allRecords = await response.json();
             console.log("Records loaded:", allRecords.length);
-            
-            // If we are on the history page, we could also populate it here
-            // but for now let's focus on analytics
+
+            if (Array.isArray(allRecords) && allRecords.length > 0) {
+                resultsTableBody.innerHTML = '';
+                reportsTableBody.innerHTML = '';
+                topPerformersData = [];
+                allRecords.forEach(record => addResultToTable({ data: record }, false));
+            }
         } catch (error) {
             console.error("Failed to fetch records:", error);
         }
     }
+
+    // ---- AI ASSISTANT (RAG) & REVIEW MONITOR LOGIC ----
+    let activeConversationId = null;
+    const assistantForm = document.getElementById('assistant-form');
+    const assistantQuestion = document.getElementById('assistant-question');
+    const assistantDomainFilter = document.getElementById('assistant-domain-filter');
+    const chatMessages = document.getElementById('chat-messages');
+    const runEvalBtn = document.getElementById('run-eval-btn');
+    const evalPanel = document.getElementById('eval-results-panel');
+    const evalJsonEl = document.getElementById('eval-results-json');
+
+    function appendChatBubble(role, htmlContent) {
+        if (!chatMessages) return;
+        const div = document.createElement('div');
+        div.className = `chat-bubble ${role}`;
+        div.innerHTML = htmlContent;
+        chatMessages.appendChild(div);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    document.querySelectorAll('.prompt-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+            if (assistantQuestion) {
+                assistantQuestion.value = chip.getAttribute('data-prompt') || '';
+                assistantQuestion.focus();
+            }
+        });
+    });
+
+    if (assistantForm) {
+        assistantForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const question = assistantQuestion.value.trim();
+            if (!question) return;
+
+            const domain = assistantDomainFilter ? assistantDomainFilter.value.trim() : '';
+            appendChatBubble('user', `<strong>You:</strong> ${escapeHTML(question)}`);
+            assistantQuestion.value = '';
+
+            try {
+                const res = await fetch('/api/ai/query', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        question,
+                        filters: domain ? { domain } : {},
+                        conversation_id: activeConversationId
+                    })
+                });
+                const payload = await res.json();
+                if (!res.ok) {
+                    throw new Error(payload.error || `HTTP ${res.status}`);
+                }
+                if (payload.conversation_id) activeConversationId = payload.conversation_id;
+
+                let citationsHtml = '';
+                if (Array.isArray(payload.citations) && payload.citations.length > 0) {
+                    citationsHtml = '<div class="citation-list">' + payload.citations.map(c => `
+                        <div class="citation-card">
+                            <span class="badge-mini">[${escapeHTML(c.citation_id)}] ${escapeHTML(c.match_type)}</span>
+                            <strong>${escapeHTML(c.student_name)}</strong> — ${escapeHTML(c.title)} (${escapeHTML(c.organized_by)})
+                            <div class="citation-passage">${escapeHTML(c.passage)}</div>
+                        </div>
+                    `).join('') + '</div>';
+                }
+
+                appendChatBubble(
+                    'assistant',
+                    `<strong>CertiAI Assistant:</strong><div style="white-space:pre-wrap; margin-top:4px;">${escapeHTML(payload.answer)}</div>${citationsHtml}`
+                );
+            } catch (err) {
+                appendChatBubble('assistant', `<strong>Error:</strong> ${escapeHTML(err.message)}`);
+            }
+        });
+    }
+
+    if (runEvalBtn) {
+        runEvalBtn.addEventListener('click', async () => {
+            evalPanel.classList.remove('hidden');
+            evalJsonEl.textContent = 'Running RAG & extraction benchmark...';
+            try {
+                const res = await fetch('/api/ai/evaluate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ experiment_name: 'ui-benchmark-run' })
+                });
+                const data = await res.json();
+                if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+                evalJsonEl.textContent = JSON.stringify(data, null, 2);
+            } catch (err) {
+                evalJsonEl.textContent = `Benchmark unavailable: ${err.message}`;
+            }
+        });
+    }
+
+    async function refreshReviewAndMonitor() {
+        const badge = document.getElementById('storage-mode-badge');
+        const reviewEmpty = document.getElementById('review-empty-state');
+        const reviewContent = document.getElementById('review-content');
+        const reviewBody = document.querySelector('#review-table tbody');
+        const jobsBody = document.querySelector('#jobs-table tbody');
+
+        try {
+            const [healthRes, queueRes, jobsRes] = await Promise.all([
+                fetch('/api/health'),
+                fetch('/api/certificates/review-queue'),
+                fetch('/api/jobs')
+            ]);
+
+            if (healthRes.ok && badge) {
+                const h = await healthRes.json();
+                badge.textContent = `Storage: ${h.storageMode}`;
+            }
+
+            if (queueRes.ok && reviewBody) {
+                const queue = await queueRes.json();
+                reviewBody.innerHTML = '';
+                if (queue.length === 0) {
+                    reviewEmpty.classList.remove('hidden');
+                    reviewContent.classList.add('hidden');
+                } else {
+                    reviewEmpty.classList.add('hidden');
+                    reviewContent.classList.remove('hidden');
+                    queue.forEach(item => {
+                        const tr = document.createElement('tr');
+                        const conf = item.confidence_score !== null ? `${Math.round(item.confidence_score * 100)}%` : 'N/A';
+                        const missing = Array.isArray(item.missing_fields) && item.missing_fields.length > 0
+                            ? item.missing_fields.join(', ')
+                            : 'None';
+                        tr.innerHTML = `
+                            <td><strong>${escapeHTML(item.Name_of_Student)}</strong></td>
+                            <td>${escapeHTML(item.Activity_Event)} (${escapeHTML(item.Details)})</td>
+                            <td>${escapeHTML(item.Organized_by)}</td>
+                            <td><span class="badge-mini">${escapeHTML(conf)}</span></td>
+                            <td>${escapeHTML(missing)}</td>
+                            <td>
+                                <button type="button" class="btn-outline approve-cert-btn" data-id="${escapeHTML(item.id)}" style="padding:6px 12px; font-size:0.8rem;">Approve</button>
+                            </td>
+                        `;
+                        reviewBody.appendChild(tr);
+                    });
+
+                    reviewBody.querySelectorAll('.approve-cert-btn').forEach(btn => {
+                        btn.addEventListener('click', async () => {
+                            const certId = btn.getAttribute('data-id');
+                            await fetch(`/api/certificates/${encodeURIComponent(certId)}/review`, {
+                                method: 'PATCH',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify({ status: 'approved' })
+                            });
+                            refreshReviewAndMonitor();
+                            fetchAllRecords();
+                        });
+                    });
+                }
+            }
+
+            if (jobsRes.ok && jobsBody) {
+                const jobs = await jobsRes.json();
+                jobsBody.innerHTML = '';
+                jobs.slice(0, 10).forEach(job => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td><code>${escapeHTML(String(job.id).slice(0, 8))}</code></td>
+                        <td>${escapeHTML(job.job_type)}</td>
+                        <td><span class="badge-mini">${escapeHTML(job.status)}</span></td>
+                        <td>${escapeHTML(job.created_at || '')}</td>
+                    `;
+                    jobsBody.appendChild(tr);
+                });
+            }
+        } catch (err) {
+            console.error('Failed to refresh monitor:', err);
+        }
+    }
+
+    const refreshMonitorBtn = document.getElementById('refresh-monitor-btn');
+    if (refreshMonitorBtn) {
+        refreshMonitorBtn.addEventListener('click', refreshReviewAndMonitor);
+    }
+    refreshReviewAndMonitor();
 
     function setupAnalytics() {
         if (!studentSearchInput) return;
@@ -574,8 +771,8 @@ document.addEventListener('DOMContentLoaded', () => {
     setupAnalytics();
 
     function escapeHTML(str) {
-        if (!str) return 'N/A';
-        return str.replace(/[&<>'"]/g, 
+        if (str === null || str === undefined || str === '') return 'N/A';
+        return String(str).replace(/[&<>'"]/g, 
             tag => ({
                 '&': '&amp;',
                 '<': '&lt;',

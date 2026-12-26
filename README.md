@@ -1,166 +1,106 @@
-# CertiAI: AI Certificate Extraction & Automation System
+# CertiAI — Applied AI + LLM + RAG Certificate Intelligence Platform
 
-## 🌟 Project Overview
-**CertiAI** is an intelligent web application designed to eliminate the tedious, manual data-entry process required for logging student or employee certificates. 
-
-By utilizing advanced **Optical Character Recognition (OCR)** and the **Google Gemini 2.5 Flash AI** model, CertiAI effortlessly visually parses unstructured certificate images (or Google Drive links) and structures key details into highly-organized, downloadable Excel reports. Furthermore, it operates as a full **Digital Credentials Management System** by providing Learner Analytics and automated top-performer tracking.
+**CertiAI** transforms unstructured student/employee certificate images and Google Drive links into verified structured records, searchable vector knowledge, grounded RAG answers with citations, and formatted Excel reports.
 
 ---
 
-## 🛠 Tech Stack
-* **Frontend:** HTML5, CSS3 (Glassmorphism Next-Gen UI), Vanilla JavaScript.
-* **Backend:** Node.js, Express.js
-* **AI & APIs:** Google Gemini 2.5 Flash API (LLM Parser), OCR.Space API (Image-to-Text).
-* **Data & File System:** Multer (File Upload Handling), ExcelJS (Spreadsheet Management).
+## Architecture Overview
 
----
-
-## 🎨 1. Concept Diagram
-*This high-level diagram visualizes the overarching goal of the project: turning messy visual data into actionable intelligence.*
+| Layer | Technology |
+| --- | --- |
+| Frontend | HTML, CSS (Glassmorphism UI), Vanilla JS |
+| Application Backend | Node.js + Express (`backend/`) |
+| AI / RAG Service | Python + FastAPI (`ai-service/`) |
+| Primary Database | PostgreSQL + `pgvector` (`backend/db/schema.sql`) |
+| Offline / Export Store | ExcelJS (`downloads/certificates.xlsx`) |
+| OCR | OCR.Space API |
+| LLM | Google Gemini API (with regex fallback when key unset) |
+| Embeddings | Sentence Transformers (`all-MiniLM-L6-v2`, 384-dim) |
+| Background Jobs | BullMQ + Redis (tracked async fallback when Redis disabled) |
+| Testing & CI | Jest, Supertest, Pytest, GitHub Actions |
+| Deployment | Docker & Docker Compose |
 
 ```mermaid
-graph TD
-    A[Unstructured Data<br/>Certificate Images / Links] --> |Upload / Submit| B((CertiAI Platform))
-    
-    B --> C[Structured Database<br/>Excel Spreadsheets]
-    B --> D[Learner Analytics<br/>Student Profiles & Timeline]
-    B --> E[Merit Tracking<br/>Top Achievers Report]
-    
-    style A fill:#f8fafc,stroke:#a5b4fc,stroke-width:2px;
-    style B fill:#6366f1,stroke:#ffffff,stroke-width:3px,color:#fff;
-    style C fill:#10b981,stroke:#059669,stroke-width:2px,color:#fff;
-    style D fill:#ec4899,stroke:#be185d,stroke-width:2px,color:#fff;
-    style E fill:#8b5cf6,stroke:#6d28d9,stroke-width:2px,color:#fff;
+flowchart LR
+    UI["Frontend SPA (public/)"] --> Node["Node.js / Express (backend/)"]
+    Node --> OCR["OCR.Space API"]
+    Node --> Gemini["Gemini Structured Extraction + Zod"]
+    Node --> PG[("PostgreSQL + pgvector")]
+    Node --> Redis["BullMQ + Redis"]
+    Node --> FastAPI["Python FastAPI AI Service (ai-service/)"]
+    FastAPI --> PG
+    FastAPI --> Emb["Sentence Transformers (384-d)"]
+    FastAPI --> GeminiRAG["Gemini Grounded RAG & Tools"]
 ```
 
 ---
 
-## 🏗 2. Block Diagram (Architecture)
-*This diagram shows the system architecture, detailing the specific components within the frontend, the backend server, and the external cloud APIs.*
+## Key Capabilities
 
-```mermaid
-graph LR
-    subgraph Frontend Client
-        U[User Interface]
-        S[Single Page Router]
-        F[File/Drive Uploader]
-    end
+1. **Validated Extraction Pipeline (`POST /api/extract`)**
+   - MIME/extension check, 5MB limit, and magic-byte file verification (PNG, JPEG, WEBP, PDF).
+   - SHA-256 file hash + Google Drive link + metadata fingerprint duplicate detection (`409 Conflict`).
+   - OCR.Space text extraction -> Gemini structured JSON extraction + Zod schema validation (or regex fallback if `GEMINI_API_KEY` is omitted).
+   - Field-level evidence confidence scoring, missing field detection, prompt version tracking, and human-review flagging.
 
-    subgraph Backend Server Node.js
-        API[Express.js Endpoints]
-        Storage[Local Uploads/Downloads]
-        Excel[ExcelJS Engine]
-        Fallback[Heuristics Fallback Parser]
-    end
+2. **PostgreSQL + pgvector Schema (`backend/db/schema.sql`)**
+   - Tables: `users`, `students`, `certificates`, `extraction_results`, `skills`, `certificate_skills`, `document_chunks` (`VECTOR(384)` + `tsvector` GIN index + HNSW index), `ai_jobs`, `conversations`, `messages`, `audit_logs`, `prompt_versions`, `eval_datasets`, `eval_runs`.
+   - Includes Excel-to-PostgreSQL migration script: `node backend/scripts/migrate_excel_to_postgres.js`.
 
-    subgraph External Cloud APIs
-        OCR[OCR.Space API]
-        LLM[Google Gemini 2.5 Flash]
-    end
+3. **Hybrid RAG & Controlled Tools (`ai-service/`)**
+   - Document chunking + 384-dim embeddings + `pgvector` cosine search + PostgreSQL `tsvector` keyword search fused via Reciprocal Rank Fusion (RRF) with metadata filters (`domain`, `level`, `student_name`, `achievement`, `organized_by`).
+   - Grounded answers with inline `[C1]` citations distinguishing **exact** vs **semantic** matches, and explicit abstention when evidence is missing.
+   - Canonical skill normalization (`app/agents/skill_normalizer.py`), portfolio summarization (`app/agents/summarizer.py`), and allowlisted analytics/export tools (`app/agents/tool_runner.py`).
 
-    U -->|POST /api/extract| API
-    S -->|GET /api/records| API
-    F -->|Multipart File| API
-    
-    API -->|Save temporarily| Storage
-    API -->|Image File| OCR
-    OCR -->|Raw Unstructured Text| API
-    
-    API -->|Prompt + Text| LLM
-    LLM -->|Formatted JSON| API
-    
-    API -->|Parsed User Data| Excel
-    Excel -->|Append Rows| Storage
-```
+4. **Evaluation Suite (`ai-service/app/evaluation/`)**
+   - Measures OCR CER/WER, extraction Precision/Recall/F1, classification Accuracy/Macro F1, retrieval Precision@K/Recall@K/MRR, citation correctness, abstention accuracy, and query latency against `ai-service/eval_data/certiai_eval_dataset.json`.
+
+5. **Review Queue, Monitor & Auth/RBAC**
+   - `GET /api/certificates/review-queue`, `PATCH /api/certificates/:id/review`, `GET /api/jobs`, `POST /api/export/excel`.
+   - `POST /api/auth/register`, `POST /api/auth/login`, `GET /api/auth/me` with `admin` / `reviewer` / `viewer` roles (`AUTH_REQUIRED=true` enforces RBAC).
 
 ---
 
-## 🔄 3. Process Flow Diagram
-*This Sequence Diagram outlines the step-by-step logic that happens when a user clicks the "Extract Data Now" button.*
+## Quick Start
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant U as User
-    participant F as Frontend App
-    participant B as Node Express Backend
-    participant O as OCR API
-    participant G as Gemini AI API
-    participant E as Excel File
-    
-    U->>F: Uploads Certificate (JPG/PNG) or Drive URL
-    F->>B: Sends API Request (POST)
-    
-    alt is Google Drive Link
-        B->>B: Convert Drive Link to Direct Download
-        B->>B: Download & Save JPG locally
-    end
+### Local Development (without Docker)
+1. Copy `.env.example` to `.env` and fill in your API keys (`GEMINI_API_KEY`, `OCR_SPACE_API_KEY`, and optionally `DATABASE_URL`).
+2. Install Node dependencies and start the backend:
+   ```bash
+   npm install
+   npm start
+   ```
+3. Install Python dependencies and start the AI service:
+   ```bash
+   cd ai-service
+   pip install -r requirements.txt
+   uvicorn app.main:app --host 0.0.0.0 --port 8000
+   ```
+4. Open `http://localhost:5000` (or the `PORT` configured in `.env`).
 
-    B->>O: Streams image for OCR parsing
-    O-->>B: Returns raw noisy string/text
-    
-    B->>G: Crafts Prompt with raw text requesting JSON rules
-    G-->>B: Returns highly structured JSON (Name, Event, Dates, etc.)
-    
-    alt AI Network Fails
-        B->>B: Falls back to built-in Regex matchers
-    end
-    
-    B->>E: Opens "certificates.xlsx" & Adds New Row
-    B-->>F: Responds with Success Message & Extracted Data
-    
-    F->>F: Identifies if "Top Performer" & Updates Stats
-    F-->>U: Renders new table row and Analytics Dashboard
-```
-
----
-
-## 🚀 Key Features
-
-1. **Intelligent Data Parsing:** Understands unstructured, messy formats natively relying on cognitive AI contexts rather than rigid templates.
-2. **Auto-Identify Top Performers:** Recognizes "Winner", "Merit", "1st Prize", etc., and dynamically pulls these individuals into special achievement reports.
-3. **Learner Analytics Dashboard:** Allows administrators to search for any individual and instantly populate a timeline of their digital credentials, calculating their dominant "Skill Domain" and proficiency automatically.
-4. **Resilient Local Fallback:** In cases where internet/AI constraints drop, relies on a custom-built Regex certificate parser to ensure operations don't freeze.
-5. **No Config DB:** Opts for direct-to-Excel append writing, meaning the data exported is immediately ready for institutional reporting without requiring database extraction.
-
----
-
-## 💻 Installation & Setup Instructions
-
-To run this project locally on your machine, follow these steps:
-
-### Prerequisites
-* Node.js (v16.x or newer)
-* npm (Node Package Manager)
-
-### 1. Clone the repository
-Move into the project folder:
+### Full Stack with Docker Compose
 ```bash
-cd finalmajor
+cp .env.example .env
+# Add GEMINI_API_KEY and OCR_SPACE_API_KEY to .env
+docker compose up --build
 ```
+This starts PostgreSQL (`pgvector/pgvector:pg16` with `schema.sql` auto-applied), Redis, `ai-service` on port `8000`, and `backend` on port `5000`.
 
-### 2. Install Dependencies
-Install all the required Node packages (Express, Multer, ExcelJS, Axios, dotenv, etc.):
+### Migrate Existing Excel Records to PostgreSQL
 ```bash
-npm install
+node backend/scripts/migrate_excel_to_postgres.js
 ```
 
-### 3. Environment Variables (.env)
-You must create a `.env` file in the root directory and add your API keys. Without these, the application will not be able to parse text or extract data.
-```env
-PORT=3000
-OCR_API_KEY=your_ocr_space_api_key
-GEMINI_API_KEY=your_google_gemini_api_key
-```
-*Note: You can get a free OCR key from [OCR.space](https://ocr.space/ocrapi) and a free Gemini key from [Google AI Studio](https://aistudio.google.com/).*
+---
 
-### 4. Start the Application
-Run the start script to launch the Node Express server:
-```bash
-npm start
-```
-*Alternatively, you can just run `node server.js` directly.*
+## Running Automated Tests
 
-### 5. Open in Browser
-Once the server is running, you can access the completely functional UI at:
-**[http://localhost:3000](http://localhost:3000)**
+- **Backend (Jest + Supertest):**
+  ```bash
+  npm test
+  ```
+- **AI Service (Pytest):**
+  ```bash
+  cd ai-service
+  python -m pytest -v
+  ```

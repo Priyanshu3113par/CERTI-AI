@@ -1,0 +1,131 @@
+{
+  "certificates": [
+    {
+      "id": "cert-001",
+      "ocr_text": "Certificate of Completion. Awarded to Aarav Sharma for completing Machine Learning Fundamentals with Python and scikit-learn organized by Coursera in March 2025. Achievement: Completion.",
+      "metadata": {
+        "Name_of_Student": "Aarav Sharma",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-002",
+      "ocr_text": "Certificate of Excellence. Proudly presented to Aarav Sharma for Python for Data Science Workshop organized by IIT Bombay on June 15, 2025. Achievement: Excellence.",
+      "metadata": {
+        "Name_of_Student": "Aarav Sharma",
+        "Activity_Event": "Workshop",
+        "Details": "Python for Data Science",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-003",
+      "ocr_text": "National AI Hackathon Winner. Awarded to Priya Nair for building an Applied Machine Learning healthcare diagnostic model using PyTorch organized by IEEE India in August 2025.",
+      "metadata": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning",
+        "Organized_by": "IEEE India",
+        "From_Date": "August 2025",
+        "To_Date": "August 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "IT & Software",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-004",
+      "ocr_text": "Certificate of Participation. Awarded to Rohan Verma for Cloud Computing & AWS Foundations Seminar organized by Amazon Web Services Academy on September 10, 2025.",
+      "metadata": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "Amazon Web Services Academy",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "IT & Software",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-005",
+      "ocr_text": "Certificate of Merit. Presented to Meera Iyer for Business Leadership and Communication Excellence organized by IIM Bangalore in October 2025.",
+      "metadata": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Workshop",
+        "Details": "Business Leadership and Communication",
+        "Organized_by": "IIM Bangalore",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Business",
+        "Proficiency": "Intermediate"
+      }
+    }
+  ],
+  "ocr_cases": [
+    {
+      "reference": "Certificate of Completion awarded to Aarav Sharma",
+      "hypothesis": "Certificate of Completion awarded to Aarav Sharma"
+    },
+    {
+      "reference": "Organized by IEEE India National Hackathon",
+      "hypothesis": "Organized by IEEE lndia National Hackathon"
+    }
+  ],
+  "rag_cases": [
+    {
+      "question": "Find students who completed certifications related to machine learning and Python",
+      "expected_cert_ids": ["cert-001", "cert-002", "cert-003"],
+      "unanswerable": false
+    },
+    {
+      "question": "Who won the IEEE India National AI Hackathon?",
+      "expected_cert_ids": ["cert-003"],
+      "unanswerable": false
+    },
+    {
+      "question": "Which student has an AWS cloud computing seminar certificate?",
+      "expected_cert_ids": ["cert-004"],
+      "unanswerable": false
+    },
+    {
+      "question": "Who has a certificate in Business Leadership from IIM Bangalore?",
+      "expected_cert_ids": ["cert-005"],
+      "unanswerable": false
+    },
+    {
+      "question": "Which student completed a Quantum Cryptography PhD fellowship at CERN in 2019?",
+      "expected_cert_ids": [],
+      "unanswerable": true
+    },
+    {
+      "question": "Who won the Olympic Swimming Gold Medal?",
+      "expected_cert_ids": [],
+      "unanswerable": true
+    }
+  ]
+}

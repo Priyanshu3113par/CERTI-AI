@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# User uploads, generated reports, and runtime data
+uploads/
+downloads/
+
+# Logs & test coverage
+*.log
+npm-debug.log*
+coverage/
+
+# Python / AI service (upcoming phases)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

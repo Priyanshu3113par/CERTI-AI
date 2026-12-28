@@ -3,6 +3,7 @@ const ExcelJS = require('exceljs');
 const { getEnv } = require('../config/env');
 const { createCertificateRepository } = require('../repositories/certificate.repository');
 const excelService = require('../services/excel.service');
+const { computeOperationalMetrics } = require('../services/metrics.service');
 const { AppError } = require('../services/validation.service');
 
 function createCertificateController(deps = {}) {
@@ -173,6 +174,18 @@ function createCertificateController(deps = {}) {
         }
     }
 
+    async function getOperationalMetrics(_req, res, next) {
+        try {
+            const metrics = await computeOperationalMetrics({
+                env: resolveEnv(),
+                repository: getRepo()
+            });
+            res.json(metrics);
+        } catch (error) {
+            next(error);
+        }
+    }
+
     return {
         listRecords,
         getReviewQueue,
@@ -181,7 +194,8 @@ function createCertificateController(deps = {}) {
         listJobs,
         downloadExcel,
         exportFilteredExcel,
-        getAnalyticsSummary
+        getAnalyticsSummary,
+        getOperationalMetrics
     };
 }
 

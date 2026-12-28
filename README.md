@@ -104,3 +104,45 @@ node backend/scripts/migrate_excel_to_postgres.js
   cd ai-service
   python -m pytest -v
   ```
+
+---
+
+## Evaluation & Engineering Benchmarks
+
+> Full methodology, retrieval analysis, and limitations: see [`docs/BENCHMARK_REPORT.md`](docs/BENCHMARK_REPORT.md).
+
+Measured on `ai-service/eval_data/certiai_eval_dataset.json` (**v2.0.0**, `2026-12-28`) — **60 certificates**, **60 RAG questions** (40 answerable + 20 unanswerable), **20 OCR cases**, and **15 duplicate-detection cases** using the local `hash-384` embedding backend (for full semantic `sentence-transformers/all-MiniLM-L6-v2` evaluation, run inside Docker or Python 3.11 with `sentence-transformers` installed).
+
+### Extraction, Generation & Safety
+
+| Metric | Baseline (Heuristic) | Improved System |
+| --- | --- | --- |
+| OCR Avg CER / WER | — | 2.01% / 13.37% |
+| Extraction F1 | 96.07% | **97.64%** (P: 98.64%, R: 96.67%) |
+| Classification Macro F1 | 100.00% | **100.00%** |
+| Retrieval Recall@3 (Hybrid) | — | **77.66%** |
+| Retrieval MRR (Hybrid) | — | **1.0000** |
+| Citation Correctness | — | **100.00%** |
+| Faithfulness | — | **87.50%** |
+| Abstention Accuracy | — | **95.00%** |
+| Average Query Latency | — | **12.99 ms** |
+| P95 Query Latency | — | **15.67 ms** |
+
+### Retrieval Mode Comparison (`@3`)
+
+| Retrieval Mode | Precision@3 | Recall@3 | MRR |
+| --- | --- | --- | --- |
+| Keyword-Only | 75.00% | 77.66% | 1.0000 |
+| Vector-Only | 72.92% | 82.66% | 1.0000 |
+| Hybrid (RRF) | 74.17% | 77.66% | 1.0000 |
+
+### Production Engineering Metrics
+
+| Engineering Metric | Measured / Estimated Value | Notes |
+| --- | --- | --- |
+| Batch Indexing Throughput | **25,983.55 certs/min** (2.31 ms/cert) | Local in-memory chunking + 384-d hash embedding |
+| Duplicate Detection Accuracy | **100.00%** (15/15) | Normalized metadata + Drive link + SHA-256 hash |
+| Human-Review Rate | **8.33%** (5/60) | Flagged when `Name_of_Student`/`Organized_by` missing or confidence `< 0.7` |
+| Estimated Cost per Document | **\$0.00133 / doc** | OCR.Space + Gemini Flash (~1,200 input / 250 output tokens) |
+| Failure Recovery Rate | **90.00%** (9/10) | Simulated transient `429`/`503` retries with bounded backoff |
+| Live Operational Endpoint | `GET /api/analytics/metrics` | Reports real-time review rate, job success, and recovery |

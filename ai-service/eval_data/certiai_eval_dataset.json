@@ -1,15 +1,509 @@
 {
+  "dataset_version": "2.0.0",
   "certificates": [
     {
       "id": "cert-001",
-      "ocr_text": "Certificate of Completion. Awarded to Aarav Sharma for completing Machine Learning Fundamentals with Python and scikit-learn organized by Coursera in March 2025. Achievement: Completion.",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nAarav Sharma\nsuccessfully completed the Course/Certification on Python for Data Science\nOrganized by: Coursera\nVenue: Online\nLevel: International\nDate: January 2025",
       "metadata": {
         "Name_of_Student": "Aarav Sharma",
         "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "N/A",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "N/A",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Online",
+        "Level": "N/A",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-002",
+      "ocr_text": "Proudly presented to\nPriya Nair\nfor Completion in Machine Learning Fundamentals (Course/Certification) conducted by Coursera on February 14, 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Course/Certification",
         "Details": "Machine Learning Fundamentals",
         "Organized_by": "Coursera",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-003",
+      "ocr_text": "IEEE India Digital Credential\nAwarded to\nRohan Verma\nProgram: Applied Machine Learning Healthcare | Type: Hackathon | Result: Winner\nIssued: March 2025 | National | Bengaluru",
+      "metadata": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
         "From_Date": "March 2025",
         "To_Date": "March 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-004",
+      "ocr_text": "CERTIFlCATE OF EXCELLENCE\nAwarded to Meera Iyer for Deep Learning with PyTorch Workshop hosted by llT Madras on April 09, 2025.",
+      "metadata": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-005",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nSneha Rao\nsuccessfully completed the Course/Certification on Generative AI and LLM Engineering\nOrganized by: Google Developer Club\nVenue: Hyderabad\nLevel: National\nDate: May 2025",
+      "metadata": {
+        "Name_of_Student": "Sneha Rao",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Sneha Rao",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-006",
+      "ocr_text": "Proudly presented to\nKarthik Reddy\nfor Participation in Cloud Computing & AWS Foundations (Seminar) conducted by AWS Academy on June 15, 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Karthik Reddy",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Karthik Reddy",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-007",
+      "ocr_text": "Microsoft Learn Digital Credential\nAwarded to\nAnanya Gupta\nProgram: Docker & Kubernetes Container Orchestration | Type: Workshop | Result: Completion\nIssued: July 2025 | International | Online",
+      "metadata": {
+        "Name_of_Student": "Ananya Gupta",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Ananya Gupta",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-008",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Vikram Singh for CI/CD Pipelines with GitHub Actions Course/Certification hosted by Infosys Springboard on August 22, 2025.",
+      "metadata": {
+        "Name_of_Student": "Vikram Singh",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Vikram Singh",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-009",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nDivya Menon\nsuccessfully completed the Course/Certification on Network Security & Cyber Defense\nOrganized by: Cisco Networking Academy\nVenue: Online\nLevel: International\nDate: September 10, 2025",
+      "metadata": {
+        "Name_of_Student": "Divya Menon",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Divya Menon",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-010",
+      "ocr_text": "Proudly presented to\nAditya Joshi\nfor Merit in Ethical Hacking & Threat Hunting (Hackathon) conducted by IIT Bombay on October 2025. National Level. Location: Mumbai.",
+      "metadata": {
+        "Name_of_Student": "Aditya Joshi",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Aditya Joshi",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-011",
+      "ocr_text": "IBM SkillsBuild Digital Credential\nAwarded to\nNeha Patel\nProgram: Full Stack Web Development with Node.js | Type: Internship | Result: Excellence\nIssued: November 18, 2025 | National | Online",
+      "metadata": {
+        "Name_of_Student": "Neha Patel",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Neha Patel",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-012",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Siddharth Kulkarni for PostgreSQL & Vector Databases Workshop hosted by NPTEL on December 2025.",
+      "metadata": {
+        "Name_of_Student": "Siddharth Kulkarni",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Siddharth Kulkarni",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "N/A",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-013",
+      "ocr_text": "Certificate of Participation\nThis is to certify that\nPooja Deshmukh\nsuccessfully completed the Conference on Embedded Systems & Robotics Control\nOrganized by: IIT Bombay\nVenue: Mumbai\nLevel: National\nDate: January 2025",
+      "metadata": {
+        "Name_of_Student": "Pooja Deshmukh",
+        "Activity_Event": "Conference",
+        "Details": "Embedded Systems & Robotics Control",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Participation",
+        "Domain": "Engineering",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Pooja Deshmukh",
+        "Activity_Event": "Conference",
+        "Details": "Embedded Systems & Robotics Control",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Participation",
+        "Domain": "Engineering",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-014",
+      "ocr_text": "Proudly presented to\nRahul Chatterjee\nfor Completion in VLSI Design & Signal Processing (Seminar) conducted by NPTEL on February 14, 2025. State Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Rahul Chatterjee",
+        "Activity_Event": "Seminar",
+        "Details": "VLSI Design & Signal Processing",
+        "Organized_by": "NPTEL",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "State",
+        "Achievement": "Completion",
+        "Domain": "Engineering",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Rahul Chatterjee",
+        "Activity_Event": "Seminar",
+        "Details": "VLSI Design & Signal Processing",
+        "Organized_by": "N/A",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "State",
+        "Achievement": "Completion",
+        "Domain": "Engineering",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-015",
+      "ocr_text": "IIM Bangalore Digital Credential\nAwarded to\nIshita Bose\nProgram: Business Leadership & Communication | Type: Workshop | Result: Merit\nIssued: March 2025 | National | Bengaluru",
+      "metadata": {
+        "Name_of_Student": "Ishita Bose",
+        "Activity_Event": "Workshop",
+        "Details": "Business Leadership & Communication",
+        "Organized_by": "IIM Bangalore",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Business & Management",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Ishita Bose",
+        "Activity_Event": "Workshop",
+        "Details": "Business Leadership & Communication",
+        "Organized_by": "IIM Bangalore",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Business & Management",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-016",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Arjun Malhotra for Product Analytics & Agile Strategy Course/Certification hosted by Coursera on April 09, 2025.",
+      "metadata": {
+        "Name_of_Student": "Arjun Malhotra",
+        "Activity_Event": "Course/Certification",
+        "Details": "Product Analytics & Agile Strategy",
+        "Organized_by": "Coursera",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Business & Management",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Arjun Malhotra",
+        "Activity_Event": "Course/Certification",
+        "Details": "Product Analytics & Agile Strategy",
+        "Organized_by": "Coursera",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Business & Management",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-017",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nKavya Krishnan\nsuccessfully completed the Course/Certification on Python for Data Science\nOrganized by: Coursera\nVenue: Online\nLevel: International\nDate: May 2025",
+      "metadata": {
+        "Name_of_Student": "Kavya Krishnan",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Kavya Krishnan",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
         "Venue": "Online",
         "Level": "International",
         "Achievement": "Completion",
@@ -18,16 +512,299 @@
       }
     },
     {
-      "id": "cert-002",
-      "ocr_text": "Certificate of Excellence. Proudly presented to Aarav Sharma for Python for Data Science Workshop organized by IIT Bombay on June 15, 2025. Achievement: Excellence.",
+      "id": "cert-018",
+      "ocr_text": "Proudly presented to\nNikhil Agarwal\nfor Completion in Machine Learning Fundamentals (Course/Certification) conducted by Coursera on June 15, 2025. International Level. Location: Online.",
       "metadata": {
-        "Name_of_Student": "Aarav Sharma",
-        "Activity_Event": "Workshop",
-        "Details": "Python for Data Science",
-        "Organized_by": "IIT Bombay",
+        "Name_of_Student": "Nikhil Agarwal",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
         "From_Date": "June 15, 2025",
         "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Nikhil Agarwal",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-019",
+      "ocr_text": "IEEE India Digital Credential\nAwarded to\nTanvi Shah\nProgram: Applied Machine Learning Healthcare | Type: Hackathon | Result: Winner\nIssued: July 2025 | National | Bengaluru",
+      "metadata": {
+        "Name_of_Student": "Tanvi Shah",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Tanvi Shah",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-020",
+      "ocr_text": "CERTIFlCATE OF EXCELLENCE\nAwarded to Manish Tiwari for Deep Learning with PyTorch Workshop hosted by llT Madras on August 22, 2025.",
+      "metadata": {
+        "Name_of_Student": "Manish Tiwari",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "N/A",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-021",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nAarav Sharma\nsuccessfully completed the Course/Certification on Generative AI and LLM Engineering\nOrganized by: Google Developer Club\nVenue: Hyderabad\nLevel: National\nDate: September 10, 2025",
+      "metadata": {
+        "Name_of_Student": "Aarav Sharma",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Aarav Sharma",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-022",
+      "ocr_text": "Proudly presented to\nPriya Nair\nfor Participation in Cloud Computing & AWS Foundations (Seminar) conducted by AWS Academy on October 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-023",
+      "ocr_text": "Microsoft Learn Digital Credential\nAwarded to\nRohan Verma\nProgram: Docker & Kubernetes Container Orchestration | Type: Workshop | Result: Completion\nIssued: November 18, 2025 | International | Online",
+      "metadata": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Online",
+        "Level": "N/A",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-024",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Meera Iyer for CI/CD Pipelines with GitHub Actions Course/Certification hosted by Infosys Springboard on December 2025.",
+      "metadata": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-025",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nSneha Rao\nsuccessfully completed the Course/Certification on Network Security & Cyber Defense\nOrganized by: Cisco Networking Academy\nVenue: Online\nLevel: International\nDate: January 2025",
+      "metadata": {
+        "Name_of_Student": "Sneha Rao",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Sneha Rao",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-026",
+      "ocr_text": "Proudly presented to\nKarthik Reddy\nfor Merit in Ethical Hacking & Threat Hunting (Hackathon) conducted by IIT Bombay on February 14, 2025. National Level. Location: Mumbai.",
+      "metadata": {
+        "Name_of_Student": "Karthik Reddy",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
         "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Karthik Reddy",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-027",
+      "ocr_text": "IBM SkillsBuild Digital Credential\nAwarded to\nAnanya Gupta\nProgram: Full Stack Web Development with Node.js | Type: Internship | Result: Excellence\nIssued: March 2025 | National | Online",
+      "metadata": {
+        "Name_of_Student": "Ananya Gupta",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Ananya Gupta",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Online",
         "Level": "National",
         "Achievement": "Excellence",
         "Domain": "IT & Software",
@@ -35,97 +812,1810 @@
       }
     },
     {
-      "id": "cert-003",
-      "ocr_text": "National AI Hackathon Winner. Awarded to Priya Nair for building an Applied Machine Learning healthcare diagnostic model using PyTorch organized by IEEE India in August 2025.",
+      "id": "cert-028",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Vikram Singh for PostgreSQL & Vector Databases Workshop hosted by NPTEL on April 09, 2025.",
       "metadata": {
-        "Name_of_Student": "Priya Nair",
-        "Activity_Event": "Hackathon",
-        "Details": "Applied Machine Learning",
-        "Organized_by": "IEEE India",
-        "From_Date": "August 2025",
-        "To_Date": "August 2025",
-        "Venue": "Bengaluru",
+        "Name_of_Student": "Vikram Singh",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Online",
         "Level": "National",
-        "Achievement": "Winner",
+        "Achievement": "Completion",
         "Domain": "IT & Software",
-        "Proficiency": "Advanced"
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Vikram Singh",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
       }
     },
     {
-      "id": "cert-004",
-      "ocr_text": "Certificate of Participation. Awarded to Rohan Verma for Cloud Computing & AWS Foundations Seminar organized by Amazon Web Services Academy on September 10, 2025.",
+      "id": "cert-029",
+      "ocr_text": "Certificate of Participation\nThis is to certify that\nDivya Menon\nsuccessfully completed the Conference on Embedded Systems & Robotics Control\nOrganized by: IIT Bombay\nVenue: Mumbai\nLevel: National\nDate: May 2025",
       "metadata": {
-        "Name_of_Student": "Rohan Verma",
-        "Activity_Event": "Seminar",
-        "Details": "Cloud Computing & AWS Foundations",
-        "Organized_by": "Amazon Web Services Academy",
-        "From_Date": "September 10, 2025",
-        "To_Date": "September 10, 2025",
-        "Venue": "Online",
-        "Level": "International",
+        "Name_of_Student": "Divya Menon",
+        "Activity_Event": "Conference",
+        "Details": "Embedded Systems & Robotics Control",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
         "Achievement": "Participation",
-        "Domain": "IT & Software",
+        "Domain": "Engineering",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Divya Menon",
+        "Activity_Event": "Conference",
+        "Details": "Embedded Systems & Robotics Control",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Participation",
+        "Domain": "Engineering",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-030",
+      "ocr_text": "Proudly presented to\nAditya Joshi\nfor Completion in VLSI Design & Signal Processing (Seminar) conducted by NPTEL on June 15, 2025. State Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Aditya Joshi",
+        "Activity_Event": "Seminar",
+        "Details": "VLSI Design & Signal Processing",
+        "Organized_by": "NPTEL",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "State",
+        "Achievement": "Completion",
+        "Domain": "Engineering",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Aditya Joshi",
+        "Activity_Event": "Seminar",
+        "Details": "VLSI Design & Signal Processing",
+        "Organized_by": "NPTEL",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "State",
+        "Achievement": "Completion",
+        "Domain": "Engineering",
         "Proficiency": "Beginner"
       }
     },
     {
-      "id": "cert-005",
-      "ocr_text": "Certificate of Merit. Presented to Meera Iyer for Business Leadership and Communication Excellence organized by IIM Bangalore in October 2025.",
+      "id": "cert-031",
+      "ocr_text": "IIM Bangalore Digital Credential\nAwarded to\nNeha Patel\nProgram: Business Leadership & Communication | Type: Workshop | Result: Merit\nIssued: July 2025 | National | Bengaluru",
       "metadata": {
-        "Name_of_Student": "Meera Iyer",
+        "Name_of_Student": "Neha Patel",
         "Activity_Event": "Workshop",
-        "Details": "Business Leadership and Communication",
+        "Details": "Business Leadership & Communication",
         "Organized_by": "IIM Bangalore",
-        "From_Date": "October 2025",
-        "To_Date": "October 2025",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
         "Venue": "Bengaluru",
         "Level": "National",
         "Achievement": "Merit",
-        "Domain": "Business",
+        "Domain": "Business & Management",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Neha Patel",
+        "Activity_Event": "Workshop",
+        "Details": "Business Leadership & Communication",
+        "Organized_by": "IIM Bangalore",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Business & Management",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-032",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Siddharth Kulkarni for Product Analytics & Agile Strategy Course/Certification hosted by Coursera on August 22, 2025.",
+      "metadata": {
+        "Name_of_Student": "Siddharth Kulkarni",
+        "Activity_Event": "Course/Certification",
+        "Details": "Product Analytics & Agile Strategy",
+        "Organized_by": "Coursera",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Business & Management",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Siddharth Kulkarni",
+        "Activity_Event": "Course/Certification",
+        "Details": "Product Analytics & Agile Strategy",
+        "Organized_by": "Coursera",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Business & Management",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-033",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nPooja Deshmukh\nsuccessfully completed the Course/Certification on Python for Data Science\nOrganized by: Coursera\nVenue: Online\nLevel: International\nDate: September 10, 2025",
+      "metadata": {
+        "Name_of_Student": "Pooja Deshmukh",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Pooja Deshmukh",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-034",
+      "ocr_text": "Proudly presented to\nRahul Chatterjee\nfor Completion in Machine Learning Fundamentals (Course/Certification) conducted by Coursera on October 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Rahul Chatterjee",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Rahul Chatterjee",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Online",
+        "Level": "N/A",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-035",
+      "ocr_text": "IEEE India Digital Credential\nAwarded to\nIshita Bose\nProgram: Applied Machine Learning Healthcare | Type: Hackathon | Result: Winner\nIssued: November 18, 2025 | National | Bengaluru",
+      "metadata": {
+        "Name_of_Student": "Ishita Bose",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Ishita Bose",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-036",
+      "ocr_text": "CERTIFlCATE OF EXCELLENCE\nAwarded to Arjun Malhotra for Deep Learning with PyTorch Workshop hosted by llT Madras on December 2025.",
+      "metadata": {
+        "Name_of_Student": "Arjun Malhotra",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Arjun Malhotra",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-037",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nKavya Krishnan\nsuccessfully completed the Course/Certification on Generative AI and LLM Engineering\nOrganized by: Google Developer Club\nVenue: Hyderabad\nLevel: National\nDate: January 2025",
+      "metadata": {
+        "Name_of_Student": "Kavya Krishnan",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Kavya Krishnan",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-038",
+      "ocr_text": "Proudly presented to\nNikhil Agarwal\nfor Participation in Cloud Computing & AWS Foundations (Seminar) conducted by AWS Academy on February 14, 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Nikhil Agarwal",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Nikhil Agarwal",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-039",
+      "ocr_text": "Microsoft Learn Digital Credential\nAwarded to\nTanvi Shah\nProgram: Docker & Kubernetes Container Orchestration | Type: Workshop | Result: Completion\nIssued: March 2025 | International | Online",
+      "metadata": {
+        "Name_of_Student": "Tanvi Shah",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "N/A",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-040",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Manish Tiwari for CI/CD Pipelines with GitHub Actions Course/Certification hosted by Infosys Springboard on April 09, 2025.",
+      "metadata": {
+        "Name_of_Student": "Manish Tiwari",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Manish Tiwari",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-041",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nAarav Sharma\nsuccessfully completed the Course/Certification on Network Security & Cyber Defense\nOrganized by: Cisco Networking Academy\nVenue: Online\nLevel: International\nDate: May 2025",
+      "metadata": {
+        "Name_of_Student": "Aarav Sharma",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Aarav Sharma",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-042",
+      "ocr_text": "Proudly presented to\nPriya Nair\nfor Merit in Ethical Hacking & Threat Hunting (Hackathon) conducted by IIT Bombay on June 15, 2025. National Level. Location: Mumbai.",
+      "metadata": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Priya Nair",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-043",
+      "ocr_text": "IBM SkillsBuild Digital Credential\nAwarded to\nRohan Verma\nProgram: Full Stack Web Development with Node.js | Type: Internship | Result: Excellence\nIssued: July 2025 | National | Online",
+      "metadata": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Rohan Verma",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-044",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Meera Iyer for PostgreSQL & Vector Databases Workshop hosted by NPTEL on August 22, 2025.",
+      "metadata": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Meera Iyer",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-045",
+      "ocr_text": "Certificate of Participation\nThis is to certify that\nSneha Rao\nsuccessfully completed the Conference on Embedded Systems & Robotics Control\nOrganized by: IIT Bombay\nVenue: Mumbai\nLevel: National\nDate: September 10, 2025",
+      "metadata": {
+        "Name_of_Student": "Sneha Rao",
+        "Activity_Event": "Conference",
+        "Details": "Embedded Systems & Robotics Control",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Participation",
+        "Domain": "Engineering",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Sneha Rao",
+        "Activity_Event": "Conference",
+        "Details": "Embedded Systems & Robotics Control",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Mumbai",
+        "Level": "N/A",
+        "Achievement": "Participation",
+        "Domain": "Engineering",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-046",
+      "ocr_text": "Proudly presented to\nKarthik Reddy\nfor Completion in VLSI Design & Signal Processing (Seminar) conducted by NPTEL on October 2025. State Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Karthik Reddy",
+        "Activity_Event": "Seminar",
+        "Details": "VLSI Design & Signal Processing",
+        "Organized_by": "NPTEL",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Online",
+        "Level": "State",
+        "Achievement": "Completion",
+        "Domain": "Engineering",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Karthik Reddy",
+        "Activity_Event": "Seminar",
+        "Details": "VLSI Design & Signal Processing",
+        "Organized_by": "NPTEL",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Online",
+        "Level": "State",
+        "Achievement": "Completion",
+        "Domain": "Engineering",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-047",
+      "ocr_text": "IIM Bangalore Digital Credential\nAwarded to\nAnanya Gupta\nProgram: Business Leadership & Communication | Type: Workshop | Result: Merit\nIssued: November 18, 2025 | National | Bengaluru",
+      "metadata": {
+        "Name_of_Student": "Ananya Gupta",
+        "Activity_Event": "Workshop",
+        "Details": "Business Leadership & Communication",
+        "Organized_by": "IIM Bangalore",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Business & Management",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Ananya Gupta",
+        "Activity_Event": "Workshop",
+        "Details": "Business Leadership & Communication",
+        "Organized_by": "IIM Bangalore",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Business & Management",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-048",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Vikram Singh for Product Analytics & Agile Strategy Course/Certification hosted by Coursera on December 2025.",
+      "metadata": {
+        "Name_of_Student": "Vikram Singh",
+        "Activity_Event": "Course/Certification",
+        "Details": "Product Analytics & Agile Strategy",
+        "Organized_by": "Coursera",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Business & Management",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Vikram Singh",
+        "Activity_Event": "Course/Certification",
+        "Details": "Product Analytics & Agile Strategy",
+        "Organized_by": "Coursera",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Business & Management",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-049",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nDivya Menon\nsuccessfully completed the Course/Certification on Python for Data Science\nOrganized by: Coursera\nVenue: Online\nLevel: International\nDate: January 2025",
+      "metadata": {
+        "Name_of_Student": "Divya Menon",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Divya Menon",
+        "Activity_Event": "Course/Certification",
+        "Details": "Python for Data Science",
+        "Organized_by": "Coursera",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-050",
+      "ocr_text": "Proudly presented to\nAditya Joshi\nfor Completion in Machine Learning Fundamentals (Course/Certification) conducted by Coursera on February 14, 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Aditya Joshi",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Aditya Joshi",
+        "Activity_Event": "Course/Certification",
+        "Details": "Machine Learning Fundamentals",
+        "Organized_by": "Coursera",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-051",
+      "ocr_text": "IEEE India Digital Credential\nAwarded to\nNeha Patel\nProgram: Applied Machine Learning Healthcare | Type: Hackathon | Result: Winner\nIssued: March 2025 | National | Bengaluru",
+      "metadata": {
+        "Name_of_Student": "Neha Patel",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Neha Patel",
+        "Activity_Event": "Hackathon",
+        "Details": "Applied Machine Learning Healthcare",
+        "Organized_by": "IEEE India",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Venue": "Bengaluru",
+        "Level": "National",
+        "Achievement": "Winner",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-052",
+      "ocr_text": "CERTIFlCATE OF EXCELLENCE\nAwarded to Siddharth Kulkarni for Deep Learning with PyTorch Workshop hosted by llT Madras on April 09, 2025.",
+      "metadata": {
+        "Name_of_Student": "Siddharth Kulkarni",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Siddharth Kulkarni",
+        "Activity_Event": "Workshop",
+        "Details": "Deep Learning with PyTorch",
+        "Organized_by": "IIT Madras",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Venue": "Chennai",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-053",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nPooja Deshmukh\nsuccessfully completed the Course/Certification on Generative AI and LLM Engineering\nOrganized by: Google Developer Club\nVenue: Hyderabad\nLevel: National\nDate: May 2025",
+      "metadata": {
+        "Name_of_Student": "Pooja Deshmukh",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Pooja Deshmukh",
+        "Activity_Event": "Course/Certification",
+        "Details": "Generative AI and LLM Engineering",
+        "Organized_by": "Google",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Venue": "Hyderabad",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Data Science & AI",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-054",
+      "ocr_text": "Proudly presented to\nRahul Chatterjee\nfor Participation in Cloud Computing & AWS Foundations (Seminar) conducted by AWS Academy on June 15, 2025. International Level. Location: Online.",
+      "metadata": {
+        "Name_of_Student": "Rahul Chatterjee",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Rahul Chatterjee",
+        "Activity_Event": "Seminar",
+        "Details": "Cloud Computing & AWS Foundations",
+        "Organized_by": "AWS Academy",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Participation",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Beginner"
+      }
+    },
+    {
+      "id": "cert-055",
+      "ocr_text": "Microsoft Learn Digital Credential\nAwarded to\nIshita Bose\nProgram: Docker & Kubernetes Container Orchestration | Type: Workshop | Result: Completion\nIssued: July 2025 | International | Online",
+      "metadata": {
+        "Name_of_Student": "Ishita Bose",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Ishita Bose",
+        "Activity_Event": "Workshop",
+        "Details": "Docker & Kubernetes Container Orchestration",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-056",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Arjun Malhotra for CI/CD Pipelines with GitHub Actions Course/Certification hosted by Infosys Springboard on August 22, 2025.",
+      "metadata": {
+        "Name_of_Student": "Arjun Malhotra",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Arjun Malhotra",
+        "Activity_Event": "Course/Certification",
+        "Details": "CI/CD Pipelines with GitHub Actions",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Venue": "Online",
+        "Level": "N/A",
+        "Achievement": "Completion",
+        "Domain": "Cloud & DevOps",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-057",
+      "ocr_text": "Certificate of Completion\nThis is to certify that\nKavya Krishnan\nsuccessfully completed the Course/Certification on Network Security & Cyber Defense\nOrganized by: Cisco Networking Academy\nVenue: Online\nLevel: International\nDate: September 10, 2025",
+      "metadata": {
+        "Name_of_Student": "Kavya Krishnan",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Kavya Krishnan",
+        "Activity_Event": "Course/Certification",
+        "Details": "Network Security & Cyber Defense",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Venue": "Online",
+        "Level": "International",
+        "Achievement": "Completion",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-058",
+      "ocr_text": "Proudly presented to\nNikhil Agarwal\nfor Merit in Ethical Hacking & Threat Hunting (Hackathon) conducted by IIT Bombay on October 2025. National Level. Location: Mumbai.",
+      "metadata": {
+        "Name_of_Student": "Nikhil Agarwal",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "N/A",
+        "Activity_Event": "Hackathon",
+        "Details": "Ethical Hacking & Threat Hunting",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Venue": "Mumbai",
+        "Level": "National",
+        "Achievement": "Merit",
+        "Domain": "Cybersecurity",
+        "Proficiency": "Advanced"
+      }
+    },
+    {
+      "id": "cert-059",
+      "ocr_text": "IBM SkillsBuild Digital Credential\nAwarded to\nTanvi Shah\nProgram: Full Stack Web Development with Node.js | Type: Internship | Result: Excellence\nIssued: November 18, 2025 | National | Online",
+      "metadata": {
+        "Name_of_Student": "Tanvi Shah",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Tanvi Shah",
+        "Activity_Event": "Internship",
+        "Details": "Full Stack Web Development with Node.js",
+        "Organized_by": "IBM SkillsBuild",
+        "From_Date": "November 18, 2025",
+        "To_Date": "November 18, 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Excellence",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      }
+    },
+    {
+      "id": "cert-060",
+      "ocr_text": "CERTIFlCATE OF COMPLETION\nAwarded to Manish Tiwari for PostgreSQL & Vector Databases Workshop hosted by NPTEL on December 2025.",
+      "metadata": {
+        "Name_of_Student": "Manish Tiwari",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
+        "Proficiency": "Intermediate"
+      },
+      "predicted_fields": {
+        "Name_of_Student": "Manish Tiwari",
+        "Activity_Event": "Workshop",
+        "Details": "PostgreSQL & Vector Databases",
+        "Organized_by": "NPTEL",
+        "From_Date": "December 2025",
+        "To_Date": "December 2025",
+        "Venue": "Online",
+        "Level": "National",
+        "Achievement": "Completion",
+        "Domain": "IT & Software",
         "Proficiency": "Intermediate"
       }
     }
   ],
   "ocr_cases": [
     {
-      "reference": "Certificate of Completion awarded to Aarav Sharma",
-      "hypothesis": "Certificate of Completion awarded to Aarav Sharma"
+      "reference": "Certificate of Completion awarded to Aarav Sharma by Coursera",
+      "hypothesis": "Certificate of Completion awarded to Aarav Sharma by Coursera"
     },
     {
-      "reference": "Organized by IEEE India National Hackathon",
-      "hypothesis": "Organized by IEEE lndia National Hackathon"
+      "reference": "Certificate of Completion awarded to Priya Nair by Coursera",
+      "hypothesis": "Certiflcate of Completion awarded to Priya Nair bv Coursera"
+    },
+    {
+      "reference": "Certificate of Winner awarded to Rohan Verma by IEEE India",
+      "hypothesis": "Certificate of Winner awardcd t0 Rohan Verma by IEEE India"
+    },
+    {
+      "reference": "Certificate of Excellence awarded to Meera Iyer by IIT Madras",
+      "hypothesis": "Certificate of Excellence awarded to Meera Iyer by IIT Madras"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Sneha Rao by Google Developer Club",
+      "hypothesis": "Certiflcate of Completion awarded to Sneha Rao bv Google Developer Club"
+    },
+    {
+      "reference": "Certificate of Participation awarded to Karthik Reddy by AWS Academy",
+      "hypothesis": "Certificate of Participation awardcd t0 Karthik Reddy by AWS Academy"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Ananya Gupta by Microsoft Learn",
+      "hypothesis": "Certificate of Completion awarded to Ananya Gupta by Microsoft Learn"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Vikram Singh by Infosys Springboard",
+      "hypothesis": "Certiflcate of Completion awarded to Vikram Singh bv Infosys Springboard"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Divya Menon by Cisco Networking Academy",
+      "hypothesis": "Certificate of Completion awardcd t0 Divya Menon by Cisco Networking Academy"
+    },
+    {
+      "reference": "Certificate of Merit awarded to Aditya Joshi by IIT Bombay",
+      "hypothesis": "Certificate of Merit awarded to Aditya Joshi by IIT Bombay"
+    },
+    {
+      "reference": "Certificate of Excellence awarded to Neha Patel by IBM SkillsBuild",
+      "hypothesis": "Certiflcate of Excellence awarded to Neha Patel bv IBM SkillsBuild"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Siddharth Kulkarni by NPTEL",
+      "hypothesis": "Certificate of Completion awardcd t0 Siddharth Kulkarni by NPTEL"
+    },
+    {
+      "reference": "Certificate of Participation awarded to Pooja Deshmukh by IIT Bombay",
+      "hypothesis": "Certificate of Participation awarded to Pooja Deshmukh by IIT Bombay"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Rahul Chatterjee by NPTEL",
+      "hypothesis": "Certiflcate of Completion awarded to Rahul Chatterjee bv NPTEL"
+    },
+    {
+      "reference": "Certificate of Merit awarded to Ishita Bose by IIM Bangalore",
+      "hypothesis": "Certificate of Merit awardcd t0 Ishita Bose by IIM Bangalore"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Arjun Malhotra by Coursera",
+      "hypothesis": "Certificate of Completion awarded to Arjun Malhotra by Coursera"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Kavya Krishnan by Coursera",
+      "hypothesis": "Certiflcate of Completion awarded to Kavya Krishnan bv Coursera"
+    },
+    {
+      "reference": "Certificate of Completion awarded to Nikhil Agarwal by Coursera",
+      "hypothesis": "Certificate of Completion awardcd t0 Nikhil Agarwal by Coursera"
+    },
+    {
+      "reference": "Certificate of Winner awarded to Tanvi Shah by IEEE India",
+      "hypothesis": "Certificate of Winner awarded to Tanvi Shah by IEEE India"
+    },
+    {
+      "reference": "Certificate of Excellence awarded to Manish Tiwari by IIT Madras",
+      "hypothesis": "Certiflcate of Excellence awarded to Manish Tiwari bv IIT Madras"
     }
   ],
   "rag_cases": [
     {
-      "question": "Find students who completed certifications related to machine learning and Python",
-      "expected_cert_ids": ["cert-001", "cert-002", "cert-003"],
-      "unanswerable": false
+      "question": "Which certificate did Aarav Sharma complete in Python for Data Science?",
+      "expected_cert_ids": [
+        "cert-001"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
     },
     {
-      "question": "Who won the IEEE India National AI Hackathon?",
-      "expected_cert_ids": ["cert-003"],
-      "unanswerable": false
+      "question": "Which certificate did Priya Nair complete in Machine Learning Fundamentals?",
+      "expected_cert_ids": [
+        "cert-002"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
     },
     {
-      "question": "Which student has an AWS cloud computing seminar certificate?",
-      "expected_cert_ids": ["cert-004"],
-      "unanswerable": false
+      "question": "Which certificate did Rohan Verma complete in Applied Machine Learning Healthcare?",
+      "expected_cert_ids": [
+        "cert-003"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
     },
     {
-      "question": "Who has a certificate in Business Leadership from IIM Bangalore?",
-      "expected_cert_ids": ["cert-005"],
-      "unanswerable": false
+      "question": "Which certificate did Meera Iyer complete in Deep Learning with PyTorch?",
+      "expected_cert_ids": [
+        "cert-004"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Sneha Rao complete in Generative AI and LLM Engineering?",
+      "expected_cert_ids": [
+        "cert-005"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Karthik Reddy complete in Cloud Computing & AWS Foundations?",
+      "expected_cert_ids": [
+        "cert-006"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Ananya Gupta complete in Docker & Kubernetes Container Orchestration?",
+      "expected_cert_ids": [
+        "cert-007"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Vikram Singh complete in CI/CD Pipelines with GitHub Actions?",
+      "expected_cert_ids": [
+        "cert-008"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Divya Menon complete in Network Security & Cyber Defense?",
+      "expected_cert_ids": [
+        "cert-009"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Aditya Joshi complete in Ethical Hacking & Threat Hunting?",
+      "expected_cert_ids": [
+        "cert-010"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Neha Patel complete in Full Stack Web Development with Node.js?",
+      "expected_cert_ids": [
+        "cert-011"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Siddharth Kulkarni complete in PostgreSQL & Vector Databases?",
+      "expected_cert_ids": [
+        "cert-012"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Pooja Deshmukh complete in Embedded Systems & Robotics Control?",
+      "expected_cert_ids": [
+        "cert-013"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Rahul Chatterjee complete in VLSI Design & Signal Processing?",
+      "expected_cert_ids": [
+        "cert-014"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Ishita Bose complete in Business Leadership & Communication?",
+      "expected_cert_ids": [
+        "cert-015"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Arjun Malhotra complete in Product Analytics & Agile Strategy?",
+      "expected_cert_ids": [
+        "cert-016"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Kavya Krishnan complete in Python for Data Science?",
+      "expected_cert_ids": [
+        "cert-017"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Nikhil Agarwal complete in Machine Learning Fundamentals?",
+      "expected_cert_ids": [
+        "cert-018"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Tanvi Shah complete in Applied Machine Learning Healthcare?",
+      "expected_cert_ids": [
+        "cert-019"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Which certificate did Manish Tiwari complete in Deep Learning with PyTorch?",
+      "expected_cert_ids": [
+        "cert-020"
+      ],
+      "unanswerable": false,
+      "category": "exact_entity"
+    },
+    {
+      "question": "Find students with Machine Learning Fundamentals certifications",
+      "expected_cert_ids": [
+        "cert-002",
+        "cert-018",
+        "cert-034",
+        "cert-050"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who attended Deep Learning with PyTorch at IIT Madras?",
+      "expected_cert_ids": [
+        "cert-004",
+        "cert-020",
+        "cert-036",
+        "cert-052"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Which students completed AWS cloud computing seminars?",
+      "expected_cert_ids": [
+        "cert-006",
+        "cert-022",
+        "cert-038",
+        "cert-054"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find students with Docker and Kubernetes container orchestration certificates",
+      "expected_cert_ids": [
+        "cert-007",
+        "cert-023",
+        "cert-039",
+        "cert-055"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who won the Applied Machine Learning Healthcare hackathon at IEEE India?",
+      "expected_cert_ids": [
+        "cert-003",
+        "cert-019",
+        "cert-035",
+        "cert-051"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "List students certified in Network Security & Cyber Defense by Cisco",
+      "expected_cert_ids": [
+        "cert-009",
+        "cert-025",
+        "cert-041",
+        "cert-057"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who completed Full Stack Web Development with Node.js?",
+      "expected_cert_ids": [
+        "cert-011",
+        "cert-027",
+        "cert-043",
+        "cert-059"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find certificates in PostgreSQL & Vector Databases from NPTEL",
+      "expected_cert_ids": [
+        "cert-012",
+        "cert-028",
+        "cert-044",
+        "cert-060"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who earned Business Leadership & Communication at IIM Bangalore?",
+      "expected_cert_ids": [
+        "cert-015",
+        "cert-031",
+        "cert-047"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Which students completed Generative AI and LLM Engineering?",
+      "expected_cert_ids": [
+        "cert-005",
+        "cert-021",
+        "cert-037",
+        "cert-053"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find Ethical Hacking & Threat Hunting merit holders from IIT Bombay",
+      "expected_cert_ids": [
+        "cert-010",
+        "cert-026",
+        "cert-042",
+        "cert-058"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who completed Python for Data Science on Coursera?",
+      "expected_cert_ids": [
+        "cert-001",
+        "cert-017",
+        "cert-033",
+        "cert-049"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find CI/CD Pipelines with GitHub Actions certifications",
+      "expected_cert_ids": [
+        "cert-008",
+        "cert-024",
+        "cert-040",
+        "cert-056"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who attended Embedded Systems & Robotics Control conference?",
+      "expected_cert_ids": [
+        "cert-013",
+        "cert-029",
+        "cert-045"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find Product Analytics & Agile Strategy certifications",
+      "expected_cert_ids": [
+        "cert-016",
+        "cert-032",
+        "cert-048"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Who completed VLSI Design & Signal Processing?",
+      "expected_cert_ids": [
+        "cert-014",
+        "cert-030",
+        "cert-046"
+      ],
+      "filters": {},
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find Data Science & AI domain certificates",
+      "expected_cert_ids": [
+        "cert-002",
+        "cert-003",
+        "cert-004",
+        "cert-005",
+        "cert-018",
+        "cert-019",
+        "cert-020",
+        "cert-021",
+        "cert-034",
+        "cert-035",
+        "cert-036",
+        "cert-037",
+        "cert-050",
+        "cert-051",
+        "cert-052",
+        "cert-053"
+      ],
+      "filters": {
+        "domain": "Data Science & AI"
+      },
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "List Cybersecurity domain certificates",
+      "expected_cert_ids": [
+        "cert-009",
+        "cert-010",
+        "cert-025",
+        "cert-026",
+        "cert-041",
+        "cert-042",
+        "cert-057",
+        "cert-058"
+      ],
+      "filters": {
+        "domain": "Cybersecurity"
+      },
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find Cloud & DevOps credentials",
+      "expected_cert_ids": [
+        "cert-006",
+        "cert-007",
+        "cert-008",
+        "cert-022",
+        "cert-023",
+        "cert-024",
+        "cert-038",
+        "cert-039",
+        "cert-040",
+        "cert-054",
+        "cert-055",
+        "cert-056"
+      ],
+      "filters": {
+        "domain": "Cloud & DevOps"
+      },
+      "unanswerable": false,
+      "category": "semantic_multi"
+    },
+    {
+      "question": "Find Business & Management certificates",
+      "expected_cert_ids": [
+        "cert-015",
+        "cert-016",
+        "cert-031",
+        "cert-032",
+        "cert-047",
+        "cert-048"
+      ],
+      "filters": {
+        "domain": "Business & Management"
+      },
+      "unanswerable": false,
+      "category": "semantic_multi"
     },
     {
       "question": "Which student completed a Quantum Cryptography PhD fellowship at CERN in 2019?",
       "expected_cert_ids": [],
-      "unanswerable": true
+      "unanswerable": true,
+      "category": "unanswerable"
     },
     {
-      "question": "Who won the Olympic Swimming Gold Medal?",
+      "question": "Who won the Olympic Swimming Gold Medal in Tokyo?",
       "expected_cert_ids": [],
-      "unanswerable": true
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Find students with Aerospace Rocket Propulsion degrees from NASA Ames.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Which student earned a Marine Biology scuba diving license in Australia?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who completed a Blockchain Supply Chain MBA at Harvard in 2018?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "List students certified in Pediatric Surgery from Johns Hopkins.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who won the International Chess Grandmaster Championship?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Find certificates in Classical Violin Performance from Juilliard.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Which student completed Nuclear Fusion Reactor Safety at ITER?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who earned a Culinary Arts Pastry Chef diploma in Paris?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Find students with Geothermal Drilling Engineering licenses.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who completed Ancient Greek Archaeology fieldwork in Athens?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Which student won the Formula 1 Telemetry Pit Crew Award?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "List certificates in Veterinary Equine Dentistry.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who completed Subsea Pipeline Welding certification in Norway?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Find students with Astrophysics Exoplanet Imaging fellowships.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who won the National Botanical Horticulture Prize?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Which student completed Medieval Manuscript Restoration at Oxford?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Find certificates in Commercial Airline Pilot Instrument Rating.",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    },
+    {
+      "question": "Who earned a Forensic Ballistics Specialist credential in 2017?",
+      "expected_cert_ids": [],
+      "unanswerable": true,
+      "category": "unanswerable"
+    }
+  ],
+  "duplicate_cases": [
+    {
+      "candidate": {
+        "Name_of_Student": "  aarav sharma ",
+        "Activity_Event": "COURSE/CERTIFICATION",
+        "Organized_by": "Coursera",
+        "From_Date": "January 2025",
+        "To_Date": "January 2025",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  priya nair ",
+        "Activity_Event": "COURSE/CERTIFICATION",
+        "Organized_by": "Coursera",
+        "From_Date": "February 14, 2025",
+        "To_Date": "February 14, 2025",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  rohan verma ",
+        "Activity_Event": "HACKATHON",
+        "Organized_by": "IEEE India",
+        "From_Date": "March 2025",
+        "To_Date": "March 2025",
+        "Achievement": "Winner",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  meera iyer ",
+        "Activity_Event": "WORKSHOP",
+        "Organized_by": "IIT Madras",
+        "From_Date": "April 09, 2025",
+        "To_Date": "April 09, 2025",
+        "Achievement": "Excellence",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  sneha rao ",
+        "Activity_Event": "COURSE/CERTIFICATION",
+        "Organized_by": "Google Developer Club",
+        "From_Date": "May 2025",
+        "To_Date": "May 2025",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  karthik reddy ",
+        "Activity_Event": "SEMINAR",
+        "Organized_by": "AWS Academy",
+        "From_Date": "June 15, 2025",
+        "To_Date": "June 15, 2025",
+        "Achievement": "Participation",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  ananya gupta ",
+        "Activity_Event": "WORKSHOP",
+        "Organized_by": "Microsoft Learn",
+        "From_Date": "July 2025",
+        "To_Date": "July 2025",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  vikram singh ",
+        "Activity_Event": "COURSE/CERTIFICATION",
+        "Organized_by": "Infosys Springboard",
+        "From_Date": "August 22, 2025",
+        "To_Date": "August 22, 2025",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  divya menon ",
+        "Activity_Event": "COURSE/CERTIFICATION",
+        "Organized_by": "Cisco Networking Academy",
+        "From_Date": "September 10, 2025",
+        "To_Date": "September 10, 2025",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "  aditya joshi ",
+        "Activity_Event": "HACKATHON",
+        "Organized_by": "IIT Bombay",
+        "From_Date": "October 2025",
+        "To_Date": "October 2025",
+        "Achievement": "Merit",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": true
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "New Student 0",
+        "Activity_Event": "Workshop",
+        "Organized_by": "Distinct Institute",
+        "From_Date": "January 2026",
+        "To_Date": "January 2026",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": false
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "New Student 1",
+        "Activity_Event": "Workshop",
+        "Organized_by": "Distinct Institute",
+        "From_Date": "January 2026",
+        "To_Date": "January 2026",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": false
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "New Student 2",
+        "Activity_Event": "Workshop",
+        "Organized_by": "Distinct Institute",
+        "From_Date": "January 2026",
+        "To_Date": "January 2026",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": false
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "New Student 3",
+        "Activity_Event": "Workshop",
+        "Organized_by": "Distinct Institute",
+        "From_Date": "January 2026",
+        "To_Date": "January 2026",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": false
+    },
+    {
+      "candidate": {
+        "Name_of_Student": "New Student 4",
+        "Activity_Event": "Workshop",
+        "Organized_by": "Distinct Institute",
+        "From_Date": "January 2026",
+        "To_Date": "January 2026",
+        "Achievement": "Completion",
+        "Google_Drive_Link": "N/A"
+      },
+      "expected_duplicate": false
     }
   ]
 }

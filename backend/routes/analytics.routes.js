@@ -6,6 +6,7 @@ function createAnalyticsRouter(deps = {}) {
     const controller = createCertificateController(deps);
 
     router.get('/analytics/summary', controller.getAnalyticsSummary);
+    router.get('/analytics/metrics', controller.getOperationalMetrics);
 
     return router;
 }
